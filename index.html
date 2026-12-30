@@ -1,3 +1,9 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a1030">
 <title>Het Eindejaars Verjaardagsspel</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -109,6 +115,14 @@ input[type="text"], input[type="search"] { flex: 1; min-width: 0; min-height: 48
 
 @media (prefers-reduced-motion: reduce) { .bomb .spark, .boom .big { animation: none; } }
 </style>
+<style>
+html{color-scheme:dark;-webkit-text-size-adjust:100%;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
 
 <div id="app">
 
@@ -385,3 +399,6 @@ if (!Array.isArray(S.seq) || S.seq.length !== Q.length) buildSeq();
 if (S.pos > S.seq.length) S.pos = 0;
 renderReady(); show('sReady');
 </script>
+
+</body>
+</html>
