@@ -98,7 +98,7 @@ input[type="text"], input[type="search"] { flex: 1; min-width: 0; min-height: 48
 
 /* ---------- boem ---------- */
 .boom { align-items: center; text-align: center; justify-content: center; }
-.boom .big { font-family: var(--display); font-weight: 800; font-size: clamp(4.2rem, 24vw, 7rem); line-height: .95; color: var(--accent); animation: shake .5s linear 2; }
+.boom .blast { font-family: var(--display); font-weight: 800; font-size: clamp(4.2rem, 24vw, 7rem); line-height: .95; color: var(--accent); animation: shake .5s linear 2; }
 @keyframes shake { 0%,100% { transform: translate(0); } 20% { transform: translate(-8px, 3px) rotate(-2deg); } 40% { transform: translate(7px, -4px) rotate(2deg); } 60% { transform: translate(-6px, 2px) rotate(-1deg); } 80% { transform: translate(5px, -2px) rotate(1deg); } }
 .boom .sub { font-size: 1.15rem; max-width: 26ch; }
 .boom .chips { justify-content: center; }
@@ -113,7 +113,7 @@ input[type="text"], input[type="search"] { flex: 1; min-width: 0; min-height: 48
 .row.now { border-color: var(--accent); }
 .row .go { margin-top: 8px; }
 
-@media (prefers-reduced-motion: reduce) { .bomb .spark, .boom .big { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .bomb .spark, .boom .blast { animation: none; } }
 </style>
 <style>
 html{color-scheme:dark;-webkit-text-size-adjust:100%;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -200,7 +200,7 @@ body{margin:0}
 
   <!-- BOEM -->
   <section id="sBoom" class="screen boom scroll" hidden>
-    <div class="big">BOEM!</div>
+    <div class="blast">BOEM!</div>
     <div class="sub display" id="boomSub">Wie de telefoon had, krijgt min 3 punten.</div>
     <div class="chips" id="boomChips"></div>
     <div class="muted" id="boomResult" aria-live="polite"></div>
